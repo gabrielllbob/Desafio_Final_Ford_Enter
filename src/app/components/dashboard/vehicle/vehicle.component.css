@@ -1,0 +1,113 @@
+.titulo-dashboard {
+    text-align: center;
+    color: #FFD700;
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.6);
+}
+
+.cards {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-top: 3%;
+    gap: 20px;
+}
+
+.quadro {
+    background-color: #1F1F1F;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(255, 69, 0, 0.4);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    width: 280px;
+    margin: 20px 0;
+    cursor: pointer;
+}
+
+.quadro:hover {
+    transform: translateY(-5px) scale(1.03);
+    box-shadow: 0 20px 40px rgba(255, 69, 0, 0.6);
+}
+
+.banner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.banner img {
+    width: 50%;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(255, 69, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.banner img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 20px 40px rgba(255, 69, 0, 0.5);
+}
+
+.quadro-titulo {
+    padding: 15px;
+    background-color: #121212;
+    color: #FFD700;
+    font-weight: bold;
+    text-align: center;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+}
+
+.quadro-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 20px;
+    color: #E0E0E0;
+}
+
+.quadro-info h2 {
+    font-weight: bold;
+    color: #FFD700;
+    margin-bottom: 8px;
+}
+
+.quadro-info h6 {
+    color: #AAAAAA;
+    font-size: 0.9rem;
+}
+
+.centro {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@media (max-width: 900px) {
+    .cards {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .quadro {
+        width: 45%;
+    }
+
+    .banner img {
+        width: 70%;
+    }
+}
+
+@media (max-width: 767px) {
+    .quadro {
+        width: 90%;
+        margin: 15px 0;
+    }
+
+    .banner img {
+        width: 90%;
+    }
+}

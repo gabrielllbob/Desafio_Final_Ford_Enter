@@ -1,0 +1,28 @@
+.cabecalho {
+    display: flex;
+    background-color: #121212;
+    color: #F0F0F0;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+.cabecalho__section {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.cabecalho__section__logo {
+    width: 15%;
+}
+
+@media (max-width: 767px) {
+    .cabecalho__section {
+
+        width: 100%;
+    }
+
+    .cabecalho__section__logo {
+        width: 33%;
+    }
+}

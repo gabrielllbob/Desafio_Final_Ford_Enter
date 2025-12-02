@@ -1,0 +1,32 @@
+main {
+    display: flex;
+    background-color: #121212; 
+    color: #F0F0F0;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+.section__login {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 13%;
+}
+
+.section__login h3 {
+    color: #FFD700;
+}
+
+@media (max-width: 767px) {
+    main {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .section__login {
+        justify-content: start;
+        padding-top: 20%;
+    }
+}

@@ -1,0 +1,88 @@
+.section__tabela-veiculos {
+    background-color: #121212;
+    min-height: 20vh;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(255, 69, 0, 0.3);
+    margin-top: 10vh;
+}
+
+.tabela-veiculos {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 0;
+    box-shadow: 0 6px 15px rgba(255, 69, 0, 0.2);
+}
+
+.tabela-veiculos-titulo th {
+    background-color: #1F1F1F;
+    color: #FFD700;
+    font-weight: bold;
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 2px solid #FF4500;
+    transition: background-color 0.3s ease;
+}
+
+.tabela-veiculos-titulo th:hover {
+    background-color: #FF4500;
+    color: #121212;
+}
+
+.tabela-veiculos-dados td {
+    background-color: #1b1b1b;
+    color: #E0E0E0;
+    padding: 10px 12px;
+    border-bottom: 1px solid #333;
+    transition: background-color 0.3s ease;
+}
+
+.tabela-veiculos-dados tr:hover td {
+    background-color: #FF4500;
+    color: #121212;
+    cursor: pointer;
+}
+
+.msgError {
+    position: absolute;
+    width: 90%;
+    max-width: 300px;
+    padding: 8px;
+    text-align: center;
+    font-size: 12px;
+    color: #FFD700;
+    background-color: #FF4500;
+    border-radius: 8px;
+    top: 80vh;
+    left: 50%;
+    transform: translateX(-50%);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+}
+
+@media (max-width: 900px) {
+    .section__tabela-veiculos {
+        padding: 15px;
+    }
+
+    .tabela-veiculos-titulo th,
+    .tabela-veiculos-dados td {
+        font-size: 0.9rem;
+        padding: 8px 10px;
+    }
+}
+
+@media (max-width: 767px) {
+    .section__tabela-veiculos {
+        padding: 10px;
+    }
+
+    #Cod-Vin {
+        font-size: 14px;
+    }
+
+    .tabela-veiculos-titulo th,
+    .tabela-veiculos-dados td {
+        font-size: 0.8rem;
+        padding: 6px 8px;
+    }
+}

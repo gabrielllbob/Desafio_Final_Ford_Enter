@@ -1,0 +1,29 @@
+header {
+    background: #FF4500;
+    padding: 20px;
+    text-align: center;
+}
+header h1 {
+    margin: 0;
+    font-size: 32px;
+    color: #fff;
+}
+main {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 8px;
+}
+h2 {
+    color: #ff5252;
+    margin-top: 30px;
+}
+a {
+    color: #ff5252;
+}
+footer {
+    margin-top: 40px;
+    padding: 20px;
+    text-align: center;
+    color: #999;
+}

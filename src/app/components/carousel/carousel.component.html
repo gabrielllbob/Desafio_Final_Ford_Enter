@@ -1,0 +1,15 @@
+<div class="carousel-container">
+    <button class="carousel-btn prev" (click)="prev()">&#10094;</button>
+
+    <div id="carousel" (mouseenter)="onMouseEnter()" (mouseleave)="onMouseLeave()">
+        <a [href]="currentItem.link">
+            <img [src]="currentItem.img" [alt]="currentItem.title" class="carousel-img fade">
+        </a>
+    </div>
+
+    <button class="carousel-btn next" (click)="next()">&#10095;</button>
+</div>
+
+<div id="carousel-title">
+    <p>{{ currentItem.title }}</p>
+</div>
